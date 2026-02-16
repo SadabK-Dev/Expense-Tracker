@@ -1,0 +1,258 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: oklch(93.2% 0.032 255.585);
+    font-family: Arial, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+
+.main-container {
+    max-width: 700px;
+    width: 100%;
+    background-color: oklch(98.5% 0.002 247.839);
+    ;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+/* Expense Tracker heading */
+.heading_main_container {
+    color: oklch(27.8% 0.033 256.848);
+    margin-top: 1rem;
+}
+
+/* box of visual data  */
+.expense_data {
+    width: 85%;
+    padding-bottom: 1.2rem;
+    background-color: oklch(98.5% 0.002 247.839);
+    background-color: oklch(96.7% 0.003 264.542);
+    box-shadow: 0px 6px 19px -9px rgba(0, 0, 0, 0.4);
+    border-radius: 10px;
+    margin-top: 1rem;
+    display: flex;
+    flex-direction: column;
+    opacity: 0.8;
+
+}
+
+/* balance  */
+.title_bal {
+    display: inline-block;
+    color: oklch(44.6% 0.03 256.802);
+    padding-left: 1rem;
+    padding-top: 0.8rem;
+    margin-left: 0.1rem;
+    font-weight: 600;
+    font-size: 0.8rem;
+}
+
+/* $100 */
+.value_bal {
+    display: inline-block;
+    color: oklch(44.6% 0.03 256.802);
+    padding-left: 1rem;
+    padding-top: 0.5rem;
+    margin-left: 0.1rem;
+    font-weight: 600;
+    font-size: 2rem;
+}
+
+.visual_expense {
+    width: 100%;
+    display: flex;
+    margin-top: 1rem;
+    gap: 1.2rem;
+}
+
+.income_visual {
+    width: 45%;
+    background-color: oklch(92.5% 0.084 155.995);
+    margin-left: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 8px;
+    padding-top: 1rem;
+    padding-bottom: 6px;
+}
+
+.income_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.title_income {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.line_income {
+    width: 63px;
+    background-color: oklch(69.358% 0.20215 147.527);
+    border-radius: 20px;
+    height: 5px;
+    display: inline-block;
+}
+
+.value_income {
+    display: inline-block;
+    font-size: 1.6rem;
+    color: oklch(72.3% 0.219 149.579);
+    font-weight: 600;
+}
+
+.expense_visual {
+    width: 45%;
+    background-color: oklch(88.5% 0.062 18.334);
+    margin-right: auto;
+    display: flex;
+    justify-content: space-between;
+    padding-left: 1rem;
+    padding-right: 1rem;
+    border-radius: 8px;
+    padding-top: 1rem;
+    padding-bottom: 6px;
+}
+
+.expense_box {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-bottom: 10px;
+}
+
+.title_expense {
+    color: white;
+    font-weight: 600;
+    margin-bottom: 2px;
+}
+
+.line_expense {
+    width: 75px;
+    background-color: oklch(63.576% 0.23673 27.29);
+    border-radius: 20px;
+    height: 5px;
+    display: inline-block;
+}
+
+.value_expense {
+    display: inline-block;
+    font-size: 1.6rem;
+    color: oklch(63.7% 0.237 25.331);
+    font-weight: 600;
+}
+
+/* transation box */
+.transaction {
+    width: 85%;
+    height: 175px;
+    margin-top: 1rem;
+    margin-bottom: rem;
+    overflow-x: hidden;
+}
+
+/* list start here */
+.transaction_list {
+    list-style: none;
+
+}
+
+/* first li */
+.transaction_data {
+    width: 100%;
+    background-color: white;
+    padding: 0.6rem 1rem;
+    margin-bottom: 4px;
+    border-radius: 6px;
+    display: flex;
+    justify-content: space-between;
+    box-shadow: 0px 6px 19px -9px rgba(0, 0, 0, 0.4);
+}
+
+/* string of li */
+.title_trans {
+    font-size: 1rem;
+    font-weight: 500;
+    color: oklch(37.3% 0.034 259.733);
+}
+
+/* contain price and delete */
+.action_box {
+    display: flex;
+    gap: 4rem;
+}
+
+.value_trans_green {
+    color: oklch(79.2% 0.209 151.711);
+    font-weight: 600;
+    font-size: 1rem;
+}
+
+.value_trans_red {
+    font-size: 1rem;
+    font-weight: 600;
+    color: oklch(57.7% 0.245 27.325);
+}
+
+.btn_trans {
+    background-image: url(delete.svg);
+    background-color: none;
+    width: 20px;
+    height: 20px;
+    margin-right: 1rem;
+    background-repeat: none;
+    border: none;
+    cursor: pointer;
+}
+
+.user_value {
+    width: 85%;
+    padding: 1rem;
+    margin-top: 1rem;
+    margin-bottom: 1.5rem;
+    background-color: oklch(96.7% 0.003 264.542);
+    box-shadow: 0px 6px 19px -9px rgba(0, 0, 0, 0.4);
+
+    display: flex;
+    justify-content: space-around;
+}
+
+
+.btn {
+    height: 2rem;
+    border: 2px solid oklch(50.369% 0.02699 258.407);
+    border-radius: 5px;
+    padding: 0 1rem;
+}
+
+
+.primary {
+    background-color: oklch(68.5% 0.169 237.323);
+    border: none;
+    color: white;
+    font-weight: 500;
+    cursor: pointer;
+    transition: background-color 0.5s ease;
+}
+
+.primary:hover {
+    background-color: oklch(65.272% 0.14539 238.847);
+}
+
+.inputBox_red {
+    border: 2px solid red;
+}
